@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#ffffff">
+
+    <!-- Identitas -->
+    <TextView
+        android:id="@+id/identitas_profile"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Dibuat oleh: Muhammad Raka Alfathan - SMK Taruna Bangsa"
+        android:textSize="14sp"
+        android:textColor="#555555"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="10dp"/>
+
+    <!-- Foto Profil -->
+    <ImageView
+        android:id="@+id/fotoProfil"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:src="@mipmap/ic_launcher"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="30dp"
+        android:background="@android:color/darker_gray"/>
+
+    <!-- Nama -->
+    <TextView
+        android:id="@+id/namaUser"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Muhammad Raka Alfathan"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_below="@id/fotoProfil"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="15dp"/>
+
+    <!-- Deskrisi -->
+    <TextView
+        android:id="@+id/deskripsiUser"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Pelajar SMK Taruna Bangsa, enggan ngoding"
+        android:textSize="14sp"
+        android:layout_below="@id/namaUser"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"/>
+
+    <!-- Tombol Edit -->
+    <Button
+        android:id="@+id/btnEdit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Edit Profil"
+        android:layout_below="@id/deskripsiUser"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="#2196F3"
+        android:textColor="#FFFFFF"/>
+
+
+
+</RelativeLayout>
